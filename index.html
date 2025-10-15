@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TaskFlow — Interactive To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1 id="app-title">TaskFlow</h1>
+
+    <!-- Task input form -->
+    <form id="task-form" aria-label="Add new task">
+      <input id="task-input" type="text" placeholder="Add new task..." required />
+      <button type="submit" id="add-btn">Add</button>
+    </form>
+
+    <!-- Dynamic task list -->
+    <ul id="task-list" aria-live="polite"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* =====================================
+   TaskFlow — Interactive To-Do List
+   Workshop 4: DOM Manipulation Styling
+   ===================================== */
+
+/* General Page Styles */
+body {
+  font-family: system-ui, sans-serif;
+  padding: 2rem;
+  background: #f6f7fb;
+  color: #333;
+}
+
+/* App Container */
+.app {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Form Layout */
+#task-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Input Box */
+#task-input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Add Button */
+#add-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+#add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Focus Styles for Accessibility */
+button:focus,
+input:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Task List */
+#task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+/* Task Item */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  opacity: 0;
+  transform: translateY(6px);
+  animation: fadeIn 300ms forwards;
+}
+
+/* Completed Tasks */
+.task-item.done .label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Small Buttons for Each Task */
+.button-small {
+  margin-left: 0.5rem;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-small:hover {
+  background: #d1d5db;
+}
+
+/* Simple Fade-In Animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
